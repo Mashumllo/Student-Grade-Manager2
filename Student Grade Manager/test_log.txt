@@ -1,0 +1,56 @@
+Test 1: Normal: average of 90 and 80
+  Expected: 85.0
+  Actual:   85.0
+  Result:   PASS
+
+Test 2: Boundary: average of 90 -> letter
+  Expected: A
+  Actual:   A
+  Result:   PASS
+
+Test 3: Boundary: empty grade list average
+  Expected: 0.0
+  Actual:   0.0
+  Result:   PASS
+
+Test 4: Invalid: grade 101 rejected
+  Expected: True
+  Actual:   True
+  Result:   PASS
+
+Test 5: Invalid: non-numeric grade rejected
+  Expected: True
+  Actual:   True
+  Result:   PASS
+
+Test 6: Invalid: duplicate ID rejected
+  Expected: True
+  Actual:   True
+  Result:   PASS
+
+Test 7: Invalid: remove unknown ID
+  Expected: True
+  Actual:   True
+  Result:   PASS
+
+Test 8: Ranking order (best first)
+  Expected: ['S2', 'S1']
+  Actual:   ['S2', 'S1']
+  Result:   PASS
+
+Test 9: File: save then load round-trip
+  Expected: {'S1': {'name': 'Ana', 'grades': [90, 80]}, 'S2': {'name': 'Ben', 'grades': [95]}}
+  Actual:   {'S1': {'name': 'Ana', 'grades': [90, 80]}, 'S2': {'name': 'Ben', 'grades': [95]}}
+  Result:   PASS
+
+Test 10: File: missing file returns {}
+  Expected: {}
+  Actual:   {}
+  Result:   PASS
+
+Test 11: File: corrupted file returns {}
+  Expected: {}
+  Actual:   {}
+  Result:   PASS
+
+11/11 tests passed
